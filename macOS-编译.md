@@ -1,9 +1,13 @@
 ## 依赖
 
 [Homebrew](https://brew.sh/)
+
 [nodejs](https://nodejs.org/)
+
 [qt](https://www.qt.io/)
+
 [appdmg](https://github.com/LinusU/node-appdmg)
+
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install node qt
