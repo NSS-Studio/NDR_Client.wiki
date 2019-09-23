@@ -1,25 +1,12 @@
 ## 依赖
-```
-Qt 5.11.2 or later
-Nodejs 8
-appdmg
-```
 
-## 安装
-
-nodejs
-
-https://nodejs.org/en/download/
-
-qt
-
-https://www.qt.io/download/
-
-appdmg
-
-https://github.com/LinusU/node-appdmg
-
-```
+[Homebrew](https://brew.sh/)
+[nodejs](https://nodejs.org/)
+[qt](https://www.qt.io/)
+[appdmg](https://github.com/LinusU/node-appdmg)
+```sh
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew install node qt
 npm install -g appdmg
 ```
 
