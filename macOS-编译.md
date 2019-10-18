@@ -14,15 +14,9 @@ chmod +x ./build.sh
 
 ## 依赖
 
-[Homebrew](https://brew.sh/)
+|[Homebrew](https://brew.sh/)|[nodejs](https://nodejs.org/)|[qt](https://www.qt.io/)|[git](https://git-scm.com/)|[appdmg](https://github.com/LinusU/node-appdmg)|
+| -- | -- | -- | -- | --|
 
-[nodejs](https://nodejs.org/)
-
-[qt](https://www.qt.io/)
-
-[git](https://git-scm.com/)
-
-[appdmg](https://github.com/LinusU/node-appdmg)
 
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
