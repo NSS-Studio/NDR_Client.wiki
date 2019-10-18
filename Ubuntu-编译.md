@@ -22,11 +22,8 @@ export PATH=`pwd`:$PATH
 
 ## 依赖
 
-[Ubuntu 16.04](https://ubuntu.com)
-
-[qt 5.12.x](https://www.qt.io/download/)
-
-[linuxdeployqt](https://github.com/probonopd/linuxdeployqt)
+|[Ubuntu 16.04](https://ubuntu.com)|[qt 5.12.x](https://www.qt.io/download/)|[linuxdeployqt](https://github.com/probonopd/linuxdeployqt)|
+| -- | -- | -- |
 
 
 ## 安装依赖
