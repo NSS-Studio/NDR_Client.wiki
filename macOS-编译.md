@@ -17,7 +17,7 @@ chmod +x ./build.sh
 |[Homebrew](https://brew.sh/)|[nodejs](https://nodejs.org/)|[qt](https://www.qt.io/)|[git](https://git-scm.com/)|[appdmg](https://github.com/LinusU/node-appdmg)|
 | -- | -- | -- | -- | --|
 
-
+## 安装依赖
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install node qt git
