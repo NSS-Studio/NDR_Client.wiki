@@ -10,7 +10,7 @@ chmod +x ./build.sh
 ./build.sh macosx release /usr/local/opt/qt 
 ```
 
-桌面上就有了一个dmg文件包 就可以安装使用了
+桌面上就有了一个打包好的dmg 就可以安装使用了
 
 ## 依赖
 
